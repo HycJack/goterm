@@ -1,0 +1,26 @@
+app-name: GoTerm
+new-tab: New Tab
+close-tab: Close Tab
+split-right: Split Right
+split-down: Split Down
+zoom: Zoom Pane
+focus-left: Focus Left
+focus-right: Focus Right
+focus-up: Focus Up
+focus-down: Focus Down
+prefix-hint: "Prefix on — press a key"
+status-no-pane: no pane
+theme: Theme
+language: Language
+follow-system: Auto
+agents: Agents
+agent-not-found: "{name} not found on PATH"
+chat: Chat
+chat-placeholder: "Ask {name}…"
+chat-send: Send
+chat-empty: "Start a conversation with {name}."
+chat-running: "Thinking…"
+chat-error: "Error: {msg}"
+quit: Quit
+prefix-key: "⌨ {key}"
+close-pane: Close Pane

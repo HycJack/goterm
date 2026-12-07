@@ -1,0 +1,26 @@
+app-name: GoTerm
+new-tab: 新建标签
+close-tab: 关闭标签
+split-right: 向右分屏
+split-down: 向下分屏
+zoom: 放大面板
+focus-left: 焦点左移
+focus-right: 焦点右移
+focus-up: 焦点上移
+focus-down: 焦点下移
+prefix-hint: "前缀键已按下 — 请按命令键"
+status-no-pane: 无面板
+theme: 主题
+language: 语言
+follow-system: 自动
+agents: Agent
+agent-not-found: "PATH 中未找到 {name}"
+chat: 聊天
+chat-placeholder: "问 {name}…"
+chat-send: 发送
+chat-empty: "与 {name} 开始对话。"
+chat-running: "思考中…"
+chat-error: "错误：{msg}"
+quit: 退出
+prefix-key: "⌨ {key}"
+close-pane: 关闭面板
